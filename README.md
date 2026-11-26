@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** This project is no longer maintained and is kept for reference only. Issues and pull requests are not monitored.
+
 # express-plates-examples
 
   This project goal is to provide very simple example for [express-plate](https://github.com/ArnaudRinquin/express-plates) package.
